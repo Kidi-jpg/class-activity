@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Eligibility Checker</title>
+</head>
+<body>
+
+  <h2>Check Eligibility</h2>
+
+  <label>Enter your salary:</label><br>
+  <input id="salary"><br><br>
+
+  <button onclick="check()">Check</button>
+
+  <p id="result"></p>
+
+  <script>
+    function check() {
+      var salary = document.getElementById("salary").value;
+
+      if (salary >= 10000) {
+        document.getElementById("result").innerText = "You are eligible!";
+      } else {
+        document.getElementById("result").innerText = "You are not eligible.";
+      }
+    }
+  </script>
+
+</body>
+</html>
+

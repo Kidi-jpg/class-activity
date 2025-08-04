@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Guessing Game</title>
+</head>
+<body>
+
+  <h2>Number Guessing Game</h2>
+
+  <p>Guess a number between 1 and 10:</p>
+  <input id="guess"><br><br>
+
+  <button onclick="checkGuess()">Guess</button>
+
+  <p id="message"></p>
+
+  <script>
+    // Pick a random number from 1 to 10
+    var secretNumber = Math.floor(Math.random() * 10) + 1;
+
+    function checkGuess() {
+      var userGuess = document.getElementById("guess").value;
+      if (userGuess == secretNumber) {
+        document.getElementById("message").innerText = "🎉 Correct! You guessed it!";
+      } else {
+        document.getElementById("message").innerText = "❌ Wrong! Try again.";
+      }
+    }
+  </script>
+
+</body>
+</html>
